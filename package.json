@@ -1,0 +1,17 @@
+{
+  "name": "raw-node-api-project",
+  "version": "1.0.0",
+  "description": "A simple Raw Node.JS project to demonstrate basic Node.JS concepts and features.",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Arian",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
